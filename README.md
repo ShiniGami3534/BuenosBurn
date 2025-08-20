@@ -1,0 +1,2 @@
+# BuenosBurn
+Everything new.
